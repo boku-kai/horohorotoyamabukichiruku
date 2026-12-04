@@ -1,0 +1,31 @@
+{
+ "id": "w309",
+ "repo": "horohorotoyamabukichiruku",
+ "repository": "https://github.com/boku-kai/horohorotoyamabukichiruku",
+ "title": "ほろほろと山吹ちる句",
+ "writer": "松尾芭蕉",
+ "script": "仮名",
+ "era": "江戸前期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Basho_Horohoroto.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Basho_Horohoroto.jpg",
+   "width": 720,
+   "height": 438,
+   "license": "Public domain",
+   "artist": "Matsuo Basho",
+   "credit": "book",
+   "description": "Picture and Poem by Matsuo Basho: ほろほろと山吹ちるかたきのおと Basho Tosei: horo horo to / yamabuki chiru ka / taki no oto.(IB-371-2, 1688) (IB-371-2, 1688) English Translation: Quietly, quietly,/ yellow mountain roses fall –/sound of the rapids. (Makoto Ueda) Tradução para o português: pétala a pétala / caem ro",
+   "date": "1688"
+  }
+ ],
+ "books": []
+}
